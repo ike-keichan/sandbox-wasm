@@ -1,4 +1,4 @@
-FROM node:26.13.1-slim
+FROM node:26.14.0-slim
 
 # pnpm を入れる。
 # コンテナは、手元のパソコンと同じユーザーで動かす（docker-compose.yml の user を参照）。
